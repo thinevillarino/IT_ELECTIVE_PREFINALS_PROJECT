@@ -1,3 +1,5 @@
-﻿// See https://aka.ms/new-console-template for more information
-
-Console.WriteLine("Hello, World!");
+﻿Console.WriteLine("IT ELECTIVE - PREFINAL EXAMINATION");
+Console.WriteLine("Student: Justine Villarino");
+Console.WriteLine("--------------------------------");
+Console.WriteLine("Prefinal Project");
+Console.WriteLine("Exam program ready.");
